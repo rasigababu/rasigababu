@@ -34,16 +34,6 @@ I'm currently focused on building **statistics and data analytics projects** tha
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Tools |
-|---|---|---|
-| [Project Name 1](link) | One line on the problem and the result (e.g. "Analyzed X to find Y") | Python, Pandas, Seaborn |
-| [Project Name 2](link) | One line on the problem and the result | SQL, Power BI |
-| [Project Name 3](link) | One line on the problem and the result | scikit-learn, Matplotlib |
-
----
-
 ## 📫 Let's Connect
 
 - 💼 [LinkedIn](https://linkedin.com/in/rasigababu)
